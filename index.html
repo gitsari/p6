@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zepto Bin Buddy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Welcome Screen -->
+  <section id="welcomeScreen" class="screen">
+    <div class="welcome-card">
+      <div class="logo-box">
+        <div class="logo">z<span class="tilt-e">e</span>pto</div>
+        <div class="logo-sub">bin buddy</div>
+      </div>
+
+      <h1>Welcome to</h1>
+      <h2 class="homescreentext">Zepto Bin Buddy</h2>
+      <p class="welcome-text">Fast bin lookup, one tap at a time.</p>
+      
+      <button id="enterBtn" class="enter-btn">Click here</button>
+    </div>
+</section>
+
+<!-- Main App Screen -->
+<section id="appScreen" class="screen">
+    <div class="container">
+        <div class="logo-box">
+            <div class="logo">z<span class="tilt-e">e</span>pto</div>
+            <div class="logo-sub">bin buddy</div>
+        </div>
+        
+        <p class="subtitle">Tap any bin to copy its code ⓘ</p>
+        
+        <div id="rows"></div>
+        
+        <div class="instructions">
+            <h3>💡 How to use</h3>
+            <ul>
+                <li>Tap any bin number above</li>
+                <li>The bin code will be copied automatically</li>
+                <li>Paste it in the HHD device</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div id="toast" aria-live="polite" aria-atomic="true"></div>
+</section>
+
+<script src="script.js"></script>
+<h1>----"ASIF'S ZEPTO BIN LOCATIONS 😉"----</h1>
+
+
+</body>
+</html>
